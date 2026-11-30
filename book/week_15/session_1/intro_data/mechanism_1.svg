@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Gegenereerd door Microsoft Visio, SVG Export mechanism_1.svg Pagina-1 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="1.53485in" height="1.55453in"
+		viewBox="0 0 110.509 111.926" xml:space="preserve" color-interpolation-filters="sRGB" class="st5">
+	<v:documentProperties v:langID="1043" v:metric="true" v:viewMarkup="false"/>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:2}
+		.st2 {fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st3 {fill:#00cc99;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st4 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st5 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<title>Pagina-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394"
+				v:shadowOffsetY="-8.50394"/>
+		<g id="shape231-1" v:mID="231" v:groupContext="shape" transform="translate(-101.63,100.213) rotate(-90)">
+			<title>Ligger, 2 pt.231</title>
+			<path d="M0 111.93 L99.21 111.93" class="st1"/>
+		</g>
+		<g id="shape232-4" v:mID="232" v:groupContext="shape" transform="translate(109.509,112.926) rotate(180)">
+			<title>Ligger, 2 pt.232</title>
+			<path d="M0 111.93 L99.21 111.93" class="st1"/>
+		</g>
+		<g id="shape233-7" v:mID="233" v:groupContext="shape" transform="translate(153.599,103.876) rotate(156.801)">
+			<title>Ligger, 2 pt.233</title>
+			<path d="M0 111.93 L107.94 111.93" class="st1"/>
+		</g>
+		<g id="shape234-10" v:mID="234" v:groupContext="shape" transform="translate(11.0049,-66.9891)">
+			<title>Scharnier.234</title>
+			<ellipse cx="2.12598" cy="109.8" rx="2.12598" ry="2.12598" class="st2"/>
+		</g>
+		<g id="group236-12" transform="translate(0.375,-0.375)" v:mID="236" v:groupContext="group">
+			<title>Scharnieroplegging.236</title>
+			<g id="shape237-13" v:mID="237" v:groupContext="shape" transform="translate(2.83465,1.42109E-14)">
+				<title>Blad.237</title>
+				<path d="M0 111.93 L14.17 111.93 L7.09 100.59 L0 111.93 Z" class="st3"/>
+			</g>
+			<g id="shape238-15" v:mID="238" v:groupContext="shape" transform="translate(2.83465,223.852) rotate(180)">
+				<title>Blad.238</title>
+				<path d="M0 111.93 L2.83 111.93" class="st4"/>
+			</g>
+			<g id="shape239-18" v:mID="239" v:groupContext="shape" transform="translate(17.0079,1.42109E-14)">
+				<title>Blad.239</title>
+				<path d="M0 111.93 L2.83 111.93" class="st4"/>
+			</g>
+		</g>
+	</g>
+</svg>

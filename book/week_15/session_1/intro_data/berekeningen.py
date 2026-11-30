@@ -1,32 +1,30 @@
 import sympy as sym
 
-w_B = sym.symbols('w_B')
+F, delta_T, EI, EA, alpha, L1, L2, L3, h = sym.symbols('F delta_T EI EA alpha L1 L2 L3 h')
 
-EI, EA, F = sym.symbols('EI EA F')
+L1 = sym.Integer(5)
+L2 = sym.Integer(4)
+h = sym.Rational(4)/10
+alpha = sym.nsimplify(1e-5)
+delta_T = sym.Integer(34)
+EI = sym.Integer(5000)
+EA = sym.Integer(200)
+F = sym.Integer(17)
 
-EI = sym.nsimplify(192*4000)
-EA = sym.nsimplify(125000)
+#alpha = sym.Rational(1e-4)
 
-F = sym.nsimplify(45*2)
+N = sym.symbols('N')
 
-print(f'EI = {EI}')
-print(f'EA = {EA}')
-print(f'F = {F}')
+w1 = N * L2 / EA
 
-V_B = sym.symbols('V_B')
-N_BC = sym.symbols('N_BC')
+T = alpha * delta_T / h * EI
 
-w_B_1 = sym.Eq(w_B, V_B * 4**3 / (3 * EI))
-V_B = sym.solve(w_B_1, V_B)[0]
-print(f'V_B = {V_B}')
+print('T =', T)
 
-H_B = sym.Eq(w_B / 5 * 3, N_BC * 5 / EA)
-N_BC = sym.solve(H_B, N_BC)[0]
-print(f'N_BC = {N_BC}')
+w2 = (F-N) * L1**3 / (EI * 3) - T * L1**2 / (EI * 2)
 
-sumF = sym.Eq(0, F - V_B - N_BC*3/5)
-w_sol = sym.solve(sumF, w_B)[0]
-print(f'w_B = {w_sol}')
+eq1 = sym.Eq(w1, w2)
+print(eq1.simplify())
+N = sym.solve(eq1, N)[0]
 
-A_V = EI / 4**3 * 3 * w_sol
-print(f'A_V = {A_V}')
+print('N =', N)
