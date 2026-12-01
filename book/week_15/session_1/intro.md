@@ -24,7 +24,7 @@ Given is the following structure:
 :::::{Admonition} Exercise
 :class: exercise
 
-Show that this structure is internally statically indeterminate to the third degree.
+Determine the degree of internal statical indeterminacy.
 
 :::::
 
@@ -59,38 +59,6 @@ The structure is closed, so the internal degree of static indeterminacy is not e
 :::::
 
 There are $3 + 3 + 3 + 3 + 1 + 3 + 3 + 2 + 1 + 2 = 24$ unknowns and $3 + 3 + 3 + 2 + 3 + 3 + + 3 + 1= 21$ equilibrium equations, so the structure is statically indeterminate to the third degree internally.
-
-::::::
-
-```{hide-sticky-margin}
-```
-
-Given is the following structure:
-
-```{figure} ./intro_data/constructie2.svg
-:align: center
-:figclass: sticky-margin
-:number:
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_SOB_3
-```
-
-:::::{exercise}
-:nonumber: true
-
-Create a statical determinate variant of this structure for the purpose of the force method. Provide the deformation condition(s).
-
-:::::
-
-::::::{admonition} Solution
-:class: solution, dropdown
-
-For example the following variant:
-
-```{figure} ./intro_data/stat_bepaald3.svg
-:align: center
-:number:
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_SOB_3
-```
 
 ::::::
 
@@ -156,7 +124,7 @@ Given the following structures:
 :::::{exercise}
 :nonumber: true
 
-Which of these is/are (a) mechanism(s)? Indicate the free displacement of the mechanism(s).
+Which of these is/are (a) mechanism(s)? Indicate the possible displacement of the mechanism(s).
 
 :::::
 
@@ -253,6 +221,16 @@ Solve the statically indeterminate force using the force method using a statical
 ::::{admonition} Solution
 :class: solution, dropdown
 
+The structure is an open structure, so the internal degree of static indeterminacy is equal to the external degree:
+
+```{figure} ./intro_data/stat_bepaald6.svg
+:align: center
+:number:
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_SOB_3
+```
+
+There are $3 + 2 + 2 = 7$ unknowns and $3 + 3 = 6$ equilibrium equations, so the structure is statically indeterminate to the first degree internally.
+
 A possible statically determinate structure is:
 
 ```{figure} ./intro_data/stat_bepaald4.svg
@@ -261,7 +239,7 @@ A possible statically determinate structure is:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_SOB_3
 ```
 
-The temperature gradient can be modelled with a kinematic equivalent bending moment $M = EI \cdot \alpha \cdot \cfrac{\Delta T}{h} = 5000 \cdot 1 \cdot 10^{-5} \cdot \cfrac{34}{0.4} = 42.5 \, \rm{kNm}$:
+The temperature gradient can be modelled with a kinematic equivalent bending moment $M = EI \cdot \alpha \cdot \cfrac{\Delta T}{h} = 5000 \cdot 1 \cdot 10^{-5} \cdot \cfrac{34}{0.4} = 4.25 \, \rm{kNm}$:
 
 ```{figure} ./intro_data/stat_bepaald5.svg
 :align: center
@@ -310,7 +288,7 @@ Now, for each of the loads the displacement can be evaluated:
 
 -   Finally, the statically indeterminate force $N$ on the bottom half of the structure:
 
-    ```{figure} ./intro_data/disp_3.svg
+    ```{figure} ./intro_data/disp_4.svg
     :align: center
     :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_SOB_3
