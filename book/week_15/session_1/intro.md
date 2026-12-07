@@ -204,7 +204,7 @@ Given the following structures:
 ```
 
 - $EI = 5 \, \rm{MNm}^2$
-- $EA = 200 \, \rm{kNm}^2$
+- $EA = 200 \, \rm{kN}$
 - $\Delta T_{\rm{AC}} = 34 \, ^{\circ} \rm{C}$
 - $\alpha = 1 \cdot 10^{-5} \, ^{\circ} \rm{C}^{-1}$
 
