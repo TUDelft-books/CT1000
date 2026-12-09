@@ -2,6 +2,9 @@
 
 [TeachBooks Versioning](https://teachbooks.io/manual/features/versioning.html) is used (a special type of semantic numbering for educational purposes) with generic format `v<academic_year>.<additions>.<errata>`.
 
+## 2026-12-09: v2026.25.0
+- Added [Week 15 - Exam Wednesday](./week_15/session_1/intro.md)
+
 ## 2026-11-27: v2026.24.0
 - Added [Week 15 - Preparation exam Wednesday](./week_15/homework/intro.md)
 
