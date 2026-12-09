@@ -335,4 +335,7 @@ You don't have to solve for the degrees-of-freedom.
 
 ## Exam assignment 1 Continuum mechanics
 
-...
+Your own submission and its grading can be found here: [<img height="12px" src="../../figures/ANS.svg" alt="ANS" class="no-zoomies"> exam assignment Continuum mechanics 1](https://ans.app/universities/1/courses/714632/assignments/2013153/go_to).
+
+The complete procedure and solution of the exercise is available [here](https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/raw/refs/heads/main/exam_continuum/Week15_Exam_continuum_mechanics.pdf)
+
