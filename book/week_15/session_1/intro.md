@@ -339,4 +339,3 @@ Your own submission and its grading can be found here: [<img height="12px" src="
 
 The complete procedure and solution of the exercise is available [here](https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/raw/refs/heads/main/exam_continuum/Week15_Exam_continuum_mechanics.pdf)
 
-...
