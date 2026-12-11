@@ -173,6 +173,24 @@ As it displaces like this:
 ```
 ::::
 
+::::{grid-item-card} Structure 4
+:columns: auto
+
+```{figure} ./intro_data/mechanism_4.svg
+:align: center
+:number:
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_SOB_3
+```
+
+As it displaces like this:
+
+```{figure} ./intro_data/mechanism_4_d.svg
+:align: center
+:number:
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_SOB_3
+```
+::::
+
 ::::{grid-item-card} Structure 5
 :columns: auto
 
