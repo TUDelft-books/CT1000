@@ -276,7 +276,6 @@ parts:
     sections:
     - file: week_15/homework/intro
     - file: week_15/session_1/intro
-# START REMOVE-FROM-PUBLISH
     - file: week_15/session_2/intro
   - file: week_16/intro
     sections:
@@ -296,6 +295,7 @@ parts:
   - file: week_20/intro
     sections:
     - file: week_20/homework/intro
+# START REMOVE-FROM-PUBLISH
     - file: week_20/session/intro
   - file: week_30/intro
     sections:
